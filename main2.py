@@ -1,4 +1,4 @@
-products = {
+		products = {
     "shampoo": 250,
     "mask": 400,
     "oil": 180,
