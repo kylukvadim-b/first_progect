@@ -1,4 +1,4 @@
-[16.11.2026 14:09] Vadim: products = {
+products = {
     "shampoo": 250,
     "mask": 400,
     "oil": 180,
@@ -13,7 +13,7 @@ quantity = {
 }
 
 while True:
-    print("\n==== Магазин ====")
+    print("==== Магазин ====")
     print("1. Показати товари")
     print("2. Додати товар")
     print("3. Вийти")
