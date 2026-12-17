@@ -151,7 +151,7 @@ while True:
     # 8. Пошук товару
     elif command == "8":
         command3 = input("Введіть назву товару: ").strip()
-[16.11.2026 14:09] Vadim: if command3 in products:
+        if command3 in products:
             print(f"{command3} - {products[command3]} грн")
         else:
             print("Товар не знайдено")
